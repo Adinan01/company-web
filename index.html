@@ -9,19 +9,23 @@
 <body>
   <nav>
     <a class="logo" href="#home">Northwind Tech</a>
-    <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
+    <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
   </nav>
 
   <header id="home" class="slider">
     <input type="radio" name="slide" id="s1" aria-label="Slide 1" checked>
     <input type="radio" name="slide" id="s2" aria-label="Slide 2">
     <input type="radio" name="slide" id="s3" aria-label="Slide 3">
+    <input type="radio" name="slide" id="s4" aria-label="Slide 4">
+    <input type="radio" name="slide" id="s5" aria-label="Slide 5">
     <div class="track">
-      <div class="slide one"><h1>Build your business on the cloud</h1><p>Secure, reliable infrastructure that grows with you.</p><a class="button" href="#contact">Start a project</a></div>
-      <div class="slide two"><h2>Release software with confidence</h2><p>Automated pipelines take your code from GitHub to live.</p><a class="button" href="#services">See services</a></div>
-      <div class="slide three"><h2>Websites your customers enjoy</h2><p>Fast pages that look right on phones and desktops.</p><a class="button" href="#about">Meet us</a></div>
-    </div>
-    <div class="dots"><label for="s1">Cloud</label><label for="s2">DevOps</label><label for="s3">Web</label></div>
+      <div class="slide one"><h1>Grow your business on the cloud</h1><p>Secure, reliable infrastructure that scales with you.</p><a class="button" href="#contact">Start a project</a></div>
+      <div class="slide two"><h2>Release software with confidence</h2><p>Automated pipelines take code from GitHub to live.</p><a class="button" href="#services">See services</a></div>
+      <div class="slide three"><h2>Websites your customers enjoy</h2><p>Fast pages that look right on phones and desktops.</p><a class="button" href="#projects">View projects</a></div>
+      <div class="slide four"><h2>Protect what you build</h2><p>Safe access, hidden secrets and only the ports you need.</p><a class="button" href="#why">Why choose us</a></div>
+      <div class="slide five"><h2>We stay after launch</h2><p>Updates, fixes and monitoring when you need them.</p><a class="button" href="#contact">Talk to us</a></div>
+      </div>
+    <div class="dots"><label for="s1">Cloud</label><label for="s2">DevOps</label><label for="s3">Web</label><label for="s4">Security</label><label for="s5">Support</label></div>
   </header>
 
   <section id="about">
@@ -38,7 +42,16 @@
     </div>
   </section>
 
-  <section id="why">
+  <section id="projects">
+    <h2>Sample projects</h2>
+    <div class="cards">
+      <details><summary>Online store</summary><p>A shop site with product pages, deployed with Docker.</p></details>
+      <details><summary>CI/CD pipeline</summary><p>Jenkins builds, pushes and deploys on separate servers.</p></details>
+      <details><summary>Cloud monitoring</summary><p>Dashboards that show server health at a glance.</p></details>
+      </div>
+  </section>
+
+  <section id="why" class="tint">
     <h2>Why choose us</h2>
     <div class="cards">
       <article><h3>Clear communication</h3><p>You know what is being built and when it ships.</p></article>
@@ -50,7 +63,8 @@
   <section id="contact" class="dark">
     <h2>Let’s talk about your project</h2>
     <p>Tell us what you need and we’ll suggest a plan.</p>
-    <a class="button" href="mailto:hello@example.com">Email hello@example.com</a>
+    <a class="button" href="https://mail.google.com/mail/?view=cm&amp;to=muhammadadhinan1234@gmail.com" target="_blank" rel="noopener">Email us</a>
+    <a class="button whatsapp" href="https://wa.me/918289911702" target="_blank" rel="noopener">Chat on WhatsApp</a>
   </section>
 
   <footer>
