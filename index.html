@@ -1,75 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Northwind Tech | Cloud and software company</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HireHub | Find tech careers</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a class="logo" href="#home">Northwind Tech</a>
-    <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
-  </nav>
+<nav>
+  <a class="logo" href="#home">HireHub</a>
+  <div class="links"><a href="#explore">Explore</a><a href="#companies">Companies</a><a href="#contact">Contact</a></div>
+  <div><button class="ghost" data-open="Login">Login</button> <button data-open="Sign up">Sign up</button></div>
+</nav>
+<header id="home">
+  <h1 class="brand">Hire<span>Hub</span></h1>
+  <p>Search companies and find their careers pages.</p>
+  <input id="search" type="search" placeholder="Search company or role" aria-label="Search companies">
+  <div id="results" class="chips"></div>
+  <p><b>Suggestions</b></p>
+  <div id="suggest" class="chips"></div>
+</header>
+<div id="banner"><div><h2 id="title"></h2><p id="text"></p></div><div id="dots"></div></div>
+<section id="names">
+  <h2>Explore companies across India</h2>
+  <div id="tiles"></div>
+</section>
 
-  <header id="home" class="slider">
-    <input type="radio" name="slide" id="s1" aria-label="Slide 1" checked>
-    <input type="radio" name="slide" id="s2" aria-label="Slide 2">
-    <input type="radio" name="slide" id="s3" aria-label="Slide 3">
-    <input type="radio" name="slide" id="s4" aria-label="Slide 4">
-    <input type="radio" name="slide" id="s5" aria-label="Slide 5">
-    <div class="track">
-      <div class="slide one"><h1>Grow your business on the cloud</h1><p>Secure, reliable infrastructure that scales with you.</p><a class="button" href="#contact">Start a project</a></div>
-      <div class="slide two"><h2>Release software with confidence</h2><p>Automated pipelines take code from GitHub to live.</p><a class="button" href="#services">See services</a></div>
-      <div class="slide three"><h2>Websites your customers enjoy</h2><p>Fast pages that look right on phones and desktops.</p><a class="button" href="#projects">View projects</a></div>
-      <div class="slide four"><h2>Protect what you build</h2><p>Safe access, hidden secrets and only the ports you need.</p><a class="button" href="#why">Why choose us</a></div>
-      <div class="slide five"><h2>We stay after launch</h2><p>Updates, fixes and monitoring when you need them.</p><a class="button" href="#contact">Talk to us</a></div>
-      </div>
-    <div class="dots"><label for="s1">Cloud</label><label for="s2">DevOps</label><label for="s3">Web</label><label for="s4">Security</label><label for="s5">Support</label></div>
-  </header>
-
-  <section id="about">
-    <h2>About us</h2>
-    <p class="lead">Northwind Tech helps growing businesses design, launch and run their software. Our developers and cloud engineers work as one team, from the first idea to daily support.</p>
-  </section>
-
-  <section id="services" class="tint">
-    <h2>Services</h2>
-    <div class="cards">
-      <article><h3>Web development</h3><p>Company sites and web apps that load quickly and are easy to update.</p></article>
-      <article><h3>Cloud solutions</h3><p>AWS setup, migration and monitoring, sized to your budget.</p></article>
-      <article><h3>DevOps automation</h3><p>CI/CD with Jenkins and Docker for repeatable releases.</p></article>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Sample projects</h2>
-    <div class="cards">
-      <details><summary>Online store</summary><p>A shop site with product pages, deployed with Docker.</p></details>
-      <details><summary>CI/CD pipeline</summary><p>Jenkins builds, pushes and deploys on separate servers.</p></details>
-      <details><summary>Cloud monitoring</summary><p>Dashboards that show server health at a glance.</p></details>
-      </div>
-  </section>
-
-  <section id="why" class="tint">
-    <h2>Why choose us</h2>
-    <div class="cards">
-      <article><h3>Clear communication</h3><p>You know what is being built and when it ships.</p></article>
-      <article><h3>Secure by habit</h3><p>Passwords and tokens stay out of the code.</p></article>
-      <article><h3>Support after launch</h3><p>We stay to fix, update and improve.</p></article>
-    </div>
-  </section>
-
-  <section id="contact" class="dark">
-    <h2>Let’s talk about your project</h2>
-    <p>Tell us what you need and we’ll suggest a plan.</p>
-    <a class="button" href="https://mail.google.com/mail/?view=cm&amp;to=muhammadadhinan1234@gmail.com" target="_blank" rel="noopener">Email us</a>
-    <a class="button whatsapp" href="https://wa.me/918289911702" target="_blank" rel="noopener">Chat on WhatsApp</a>
-  </section>
-
-  <footer>
-    <p>© 2026 Northwind Tech</p>
-    <a href="#home">Back to top</a>
-  </footer>
+<section id="explore">
+  <h2>Explore careers</h2>
+  <div id="chips"></div>
+  <div id="jobs" class="cards"></div>
+</section>
+<section id="companies" class="tint">
+  <h2>Company career pages</h2>
+  <p>Apply and read the latest openings on each official website.</p>
+  <div id="list" class="cards"></div>
+</section>
+<section id="contact" class="dark">
+  <h2>Need help?</h2>
+  <a class="button" href="https://mail.google.com/mail/?view=cm&amp;to=muhammadadhinan1234@gmail.com" target="_blank" rel="noopener">Email us</a>
+  <a class="button whatsapp" href="https://wa.me/918289911702" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</section>
+<footer>© 2026 HireHub. A student demo project, not linked to the companies listed.</footer>
+<dialog id="box">
+  <form method="dialog">
+    <h2 id="boxTitle"></h2>
+    <p>Demo only. Nothing is saved or sent.</p>
+    <input placeholder="Name" aria-label="Name">
+    <input type="email" placeholder="Email" aria-label="Email">
+    <button>Continue</button>
+  </form>
+</dialog>
+<script>
+const $ = id => document.getElementById(id);
+const slides = [
+  ['Find your first tech job','Search roles and go straight to official career pages.','office'],
+  ['DevOps and cloud careers','Jenkins, Docker, Kubernetes and AWS skills in one place.','server'],
+  ['Data analytics careers','Turn numbers into decisions.','data'],
+  ['Digital marketing careers','Help brands reach people online.','team'],
+  ['Freshers welcome','Start with internships and entry-level roles.','study']
+];
+const companies = {
+  Infosys:'https://www.infosys.com/careers.html',
+  TCS:'https://www.tcs.com/careers',
+  Wipro:'https://careers.wipro.com',
+  HCLTech:'https://www.hcltech.com/careers',
+  Zoho:'https://www.zoho.com/careers/',
+  Cognizant:'https://careers.cognizant.com'
+};
+const roles = ['DevOps','Data Analytics','Digital Marketing','Cloud','Web Development'];
+let now = 0;
+function show(i){
+  now = i;
+  const [t,p,img] = slides[i];
+  $('title').textContent = t;
+  $('text').textContent = p;
+  $('banner').style.backgroundImage = `linear-gradient(#0b1f3acc,#0b1f3acc),url(https://picsum.photos/seed/${img}/1400/700)`;
+  [...$('dots').children].forEach((d,n) => d.classList.toggle('on', n === i));
+}
+slides.forEach((s,i) => {
+  const d = document.createElement('button');
+  d.ariaLabel = 'Slide ' + (i+1);
+  d.onclick = () => show(i);
+  $('dots').append(d);
+});
+show(0);
+setInterval(() => show((now+1) % slides.length), 4000);
+function jobs(q){
+  q = q.toLowerCase().trim().replace(/ (careers?|jobs?)$/, '');
+  let out = '';
+  for (const [c,url] of Object.entries(companies))
+    for (const r of roles)
+      if (`${c} ${r}`.toLowerCase().includes(q))
+        out += `<article><h3>${r}</h3><p>${c}</p><a href="${url}" target="_blank" rel="noopener">Check openings at ${c}</a></article>`;
+  $('jobs').innerHTML = out || '<p>No match. Try a company or role name.</p>';
+}
+jobs('DevOps');
+const suggested = ['Tata Electronics','Zoho Corp','Hindustan Coca Cola','Red Chillies','Samsung India','Allen Career Institute','Urbanclap','Upgrad Education','Groww','Royal Challengers'];
+const listed = ['Amara Raja','Ashirvad','Ashok Leyland','Coromandel','Eurofins','MG','Royal Enfield','Tata Nexarc','UpThink','Sumeru','Ambit','Adyar Ananda Bhavan','Ken','Ratnabali','DMart','Mahindra'];
+const all = [...suggested, ...listed, ...Object.keys(companies)];
+const link = c => `<a href="https://www.google.com/search?q=${encodeURIComponent(c + ' careers')}" target="_blank" rel="noopener">${c}</a>`;
+$('suggest').innerHTML = suggested.map(link).join('');
+$('tiles').innerHTML = listed.map(link).join('');
+$('search').oninput = e => {
+  const q = e.target.value.toLowerCase().trim().replace(/ (careers?|jobs?)$/, '');
+  $('results').innerHTML = q ? all.filter(c => c.toLowerCase().includes(q)).map(link).join('') : '';
+  jobs(q);
+};
+$('search').onkeydown = e => {
+  const first = $('results').querySelector('a');
+  if (e.key === 'Enter') first ? first.click() : $('explore').scrollIntoView();
+};
+roles.forEach(r => {
+  const b = document.createElement('button');
+  b.textContent = r;
+  b.onclick = () => jobs(r);
+  $('chips').append(b);
+});
+$('list').innerHTML = Object.entries(companies).map(([c,u]) => `<article><h3>${c}</h3><a href="${u}" target="_blank" rel="noopener">${c} careers</a></article>`).join('');
+document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => {
+  $('boxTitle').textContent = b.dataset.open;
+  $('box').showModal();
+});
+</script>
 </body>
 </html>
